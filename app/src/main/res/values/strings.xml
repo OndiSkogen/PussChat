@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PussChat</string>
+    <string name="default_notification_channel_id">puss_notifications</string>
+    <string name="puss_notification_title">Puss Notifikation</string>
+    <string name="puss_notification_body">%1$s pussade dig!</string>
+</resources> 
